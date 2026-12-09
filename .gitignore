@@ -1,0 +1,8 @@
+node_modules/
+out/
+tmp/
+voice/
+audio/out/
+.env*
+*.wav
+*.mp4
